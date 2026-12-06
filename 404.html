@@ -1,6 +1,14 @@
 <!doctype html>
 <html lang="en">
   <head>
+    <script>
+      (function () {
+        var path = location.pathname.replace(/\/+$/, "");
+        if (!path || path === "/") return;
+        if (location.hash.indexOf("#/") === 0) return;
+        location.replace("/#" + path + location.search);
+      })();
+    </script>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <title>The Apology — For what was never said</title>
@@ -11,8 +19,8 @@
       href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Instrument+Sans:wght@400;500;600&family=Noto+Serif+Display:ital@1&family=Noto+Serif:ital,wght@0,400;1,400&display=swap"
       rel="stylesheet"
     />
-    <script type="module" crossorigin src="./assets/index-BN8vCI71.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-BOOc7d5P.css">
+    <script type="module" crossorigin src="./assets/index-B9aWKsiw.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DAQw-0mp.css">
   </head>
   <body>
     <div id="root"></div>
